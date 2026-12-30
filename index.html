@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bui Anh Linh (Chris), AI Engineer and Researcher</title>
+    <meta name="description" content="Bui Anh Linh (Chris) is an AI engineer and a Research Assistant at VinUniversity, working on computer vision, large language models, agents and digital twins." />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Bui Anh Linh (Chris), AI Engineer and Researcher" />
+    <meta property="og:description" content="AI engineering, research and agentic systems, from language models to digital twins." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Apply the theme before first paint so the page never flashes.
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>
