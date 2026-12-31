@@ -8,7 +8,7 @@ const ReportDialog = ({ item, onClose }: { item: Coursework; onClose: () => void
   const report = REPORTS[item.id];
 
   return (
-    <Dialog label={`Topic report, ${item.date}`} title={item.title} onClose={onClose}>
+    <Dialog label="Topic report" title={item.title} onClose={onClose}>
       <Lead>{report.summary}</Lead>
 
       <StepFlow steps={report.steps.map((name) => ({ name }))} label="Steps" />

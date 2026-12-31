@@ -29,7 +29,6 @@ export interface Project {
 export interface Coursework {
   id: string;
   title: string;
-  date: string;
   methods: string[];
   /** Results measured in the project itself, shown separately from the published figures. */
   ownResults?: string[];

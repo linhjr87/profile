@@ -372,12 +372,12 @@ export const THESIS = {
 
 // Each entry opens its report from reports.ts. Add `ownResults` once there are results from the project itself.
 export const COURSEWORK: Coursework[] = [
-  { id: 'bert', title: 'Sentiment analysis with fine-tuned BERT', date: 'Aug 2025', methods: ['BERT', 'transfer learning', 'text preprocessing'] },
-  { id: 'recommender', title: 'Movie recommendation system', date: 'June 2025', methods: ['SVD', 'neural collaborative filtering', 'content-based filtering'] },
-  { id: 'yolo', title: 'Object detection on a custom dataset', date: 'Apr 2025', methods: ['YOLOv5', 'transfer learning', 'data augmentation'] },
-  { id: 'unet', title: 'Medical image segmentation', date: 'Feb 2025', methods: ['U-Net', 'data augmentation', 'loss function optimization'] },
-  { id: 'vit', title: 'Vision Transformers against CNNs', date: 'Dec 2024', methods: ['ViT', 'attention visualization', 'comparative analysis'] },
-  { id: 'gan', title: 'Image synthesis with GANs', date: 'Oct 2024', methods: ['DCGAN', 'Progressive GAN', 'loss analysis'] },
+  { id: 'bert', title: 'Sentiment analysis with fine-tuned BERT', methods: ['BERT', 'transfer learning', 'text preprocessing'] },
+  { id: 'recommender', title: 'Movie recommendation system', methods: ['SVD', 'neural collaborative filtering', 'content-based filtering'] },
+  { id: 'yolo', title: 'Object detection on a custom dataset', methods: ['YOLOv5', 'transfer learning', 'data augmentation'] },
+  { id: 'unet', title: 'Medical image segmentation', methods: ['U-Net', 'data augmentation', 'loss function optimization'] },
+  { id: 'vit', title: 'Vision Transformers against CNNs', methods: ['ViT', 'attention visualization', 'comparative analysis'] },
+  { id: 'gan', title: 'Image synthesis with GANs', methods: ['DCGAN', 'Progressive GAN', 'loss analysis'] },
 ];
 
 export const COMPETITIONS: Competition[] = [

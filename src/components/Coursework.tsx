@@ -42,7 +42,6 @@ const Coursework = () => {
                   <span className="block font-bold leading-snug sm:text-lg">{item.title}</span>
                   <span className="muted block text-sm">{item.methods.join(', ')}</span>
                 </span>
-                <span className="muted hidden w-20 shrink-0 text-right text-sm sm:block">{item.date}</span>
                 <span className="flex shrink-0 items-center gap-1.5 rounded-lg bg-stone-100 px-3 py-2 text-sm font-bold transition-colors group-hover:bg-blue-50 group-hover:text-blue-700 dark:bg-neutral-800 dark:group-hover:bg-blue-900/30 dark:group-hover:text-blue-300">
                   <FileText size={16} aria-hidden="true" /> <span className="hidden sm:inline">Report</span>
                 </span>
